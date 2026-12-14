@@ -1,5 +1,7 @@
 # QoS Under Fire
 
+## LIVE DEMO: https://danielalves.xyz/qos
+
 [QoS Under Fire](https://danielalves.xyz/qos) compares FIFO, static and adaptive scheduling under congestion. The model describes a hypothetical network and cannot estimate real website failure thresholds.
 
 ## Run the lab
